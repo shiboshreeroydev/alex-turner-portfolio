@@ -28,11 +28,10 @@ panel — no code changes needed for content.
 1. Start **Apache** and **MySQL** in the XAMPP Control Panel.
 2. Open phpMyAdmin (`http://localhost/phpmyadmin`) and create a database
    named **`alex_portfolio`** (collation `utf8mb4_unicode_ci`).
-3. Unzip this project anywhere, e.g. `C:\xampp\htdocs\alex-turner-portfolio`.
-4. Double-click **`run-xampp.bat`** — it installs Composer packages, creates
-   `.env`, generates the app key, runs migrations + seeders, links storage
-   and starts the site at <http://localhost:8000>.
-   (Composer must be installed: <https://getcomposer.org/download/>)
+3. Clone or unzip this project anywhere, e.g. `C:\xampp\htdocs\alex-turner-portfolio`.
+4. In a terminal inside the project folder, run the manual setup commands
+   below (Composer must be installed: <https://getcomposer.org/download/>),
+   then open <http://localhost:8000>.
 
 ### Manual setup (any OS)
 
