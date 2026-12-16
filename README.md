@@ -12,10 +12,14 @@ Font Awesome · Google Fonts (Archivo + Inter)
 Everything on the homepage is **database-driven** and editable from the admin
 panel — no code changes needed for content.
 
-## Preview
+## Website preview
 
 <p align="center">
-  <img src="public/images/og-image.jpg" alt="Alex Turner portfolio preview" width="100%">
+  <img src="docs/website-preview.png" alt="Alex Turner portfolio website — homepage hero" width="100%">
+</p>
+
+<p align="center">
+  <img src="public/images/og-image.jpg" alt="Alex Turner portfolio preview artwork" width="100%">
 </p>
 
 ### Gallery artwork
