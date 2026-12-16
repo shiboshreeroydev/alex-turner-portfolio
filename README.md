@@ -12,6 +12,64 @@ Font Awesome · Google Fonts (Archivo + Inter)
 Everything on the homepage is **database-driven** and editable from the admin
 panel — no code changes needed for content.
 
+## Preview
+
+<p align="center">
+  <img src="public/images/og-image.jpg" alt="Alex Turner portfolio preview" width="100%">
+</p>
+
+### Gallery artwork
+
+<p align="center">
+  <img src="public/images/gallery-1.jpg" alt="Gallery artwork 1" width="24%">
+  <img src="public/images/gallery-2.jpg" alt="Gallery artwork 2" width="24%">
+  <img src="public/images/gallery-3.jpg" alt="Gallery artwork 3" width="24%">
+  <img src="public/images/gallery-4.jpg" alt="Gallery artwork 4" width="24%">
+</p>
+<p align="center">
+  <img src="public/images/gallery-5.jpg" alt="Gallery artwork 5" width="24%">
+  <img src="public/images/gallery-6.jpg" alt="Gallery artwork 6" width="24%">
+  <img src="public/images/gallery-7.jpg" alt="Gallery artwork 7" width="24%">
+  <img src="public/images/gallery-8.jpg" alt="Gallery artwork 8" width="24%">
+</p>
+
+### Project artwork
+
+**Skyline Studios**
+
+<p align="center">
+  <img src="public/images/project-skyline-1.jpg" alt="Skyline Studios project 1" width="49%">
+  <img src="public/images/project-skyline-2.jpg" alt="Skyline Studios project 2" width="49%">
+</p>
+
+**Pixel Forge**
+
+<p align="center">
+  <img src="public/images/project-pixelforge-1.jpg" alt="Pixel Forge project 1" width="49%">
+  <img src="public/images/project-pixelforge-2.jpg" alt="Pixel Forge project 2" width="49%">
+</p>
+
+**MetaForm Creations**
+
+<p align="center">
+  <img src="public/images/project-metaform-1.jpg" alt="MetaForm Creations project 1" width="49%">
+  <img src="public/images/project-metaform-2.jpg" alt="MetaForm Creations project 2" width="49%">
+</p>
+
+### Testimonial avatars
+
+<p align="center">
+  <img src="public/images/avatar-1.png" alt="Testimonial avatar 1" width="10%">
+  <img src="public/images/avatar-2.png" alt="Testimonial avatar 2" width="10%">
+  <img src="public/images/avatar-3.png" alt="Testimonial avatar 3" width="10%">
+  <img src="public/images/avatar-4.png" alt="Testimonial avatar 4" width="10%">
+  <img src="public/images/avatar-5.png" alt="Testimonial avatar 5" width="10%">
+  <img src="public/images/avatar-6.png" alt="Testimonial avatar 6" width="10%">
+  <img src="public/images/avatar-7.png" alt="Testimonial avatar 7" width="10%">
+  <img src="public/images/avatar-8.png" alt="Testimonial avatar 8" width="10%">
+  <img src="public/images/avatar-9.png" alt="Testimonial avatar 9" width="10%">
+</p>
+
 ## Demo admin login
 
 | | |
